@@ -1,0 +1,45 @@
+<i> - Es cursiva, pero tambien representa iconos o simbolos de manera semantica.
+bg bx-x probablemente está aplicando estilos específicos al icono que representa un botón de cierre para 
+el menú de navegación.
+    (Linea 17 y linea 26)
+    
+
+
+:root es un selector especial que se utiliza para hacer referencia al elemento raíz del documento 
+HTML, que es el elemento <html>. Se usa principalmente para establecer variables CSS globales, 
+también conocidas como variables personalizadas CSS.
+
+overflow: hidden se utiliza para controlar cómo se maneja el contenido que desborda el área del 
+contenedor. Cuando se establece overflow: hidden en un elemento HTML, cualquier contenido que sobresalga 
+del contenedor será ocultado y no será visible para el usuario.
+
+
+La unidad vh en CSS representa el porcentaje de la altura de la ventana gráfica del navegador. Es decir, 1vh es el 1% de la 
+altura del área de visualización del navegador.
+
+
+La propiedad CSS font-weight se utiliza para especificar el grosor o la "pesadez" de la fuente de texto. Controla la densidad 
+relativa de la fuente y puede hacer que el texto parezca más delgado o más grueso.
+
+La unidad de medida rem en CSS representa el tamaño de la fuente del elemento raíz (<html>), lo que significa "tamaño de fuente raíz".
+La principal característica de rem es que toma como referencia el tamaño de fuente definido en el elemento raíz (<html>), 
+no del elemento padre directo como lo hace em. 
+
+.bg-primary {background-color: var(--primary)!important;} Important es para que se sobreescriba.
+
+d-block - Para posicionar los elementos del nav en lineas distintas.
+
+ position-absolute top-0 - Para que no quede el menu de navegacion tan abajo
+
+z-index te permite ajustar el orden de las capas de los objetos cuando el contenido está siendo renderizado.
+
+grid-template-columns: 1fr max-content 1fr; - La propiedad grid-template-columns en CSS se utiliza 
+para definir las columnas de una cuadrícula CSS. 
+    1fr: Una fracción del espacio disponible en el contenedor.
+    max-content: La anchura máxima del contenido dentro de la columna.
+
+Js:
+
+La función toggle en JavaScript se utiliza principalmente para alternar entre dos estados o valores. 
+Puede ser aplicada a elementos HTML, como clases, estilos, visibilidad, y más. La función toggle alterna entre 
+dos estados alternativos cada vez que se invoca.
